@@ -1,16 +1,28 @@
-## Hi there 👋
+```text
+ _    __                 __                    __
+| |  / /___ _____ _____ / /_  ____  ____  ____/ /
+| | / / __ `/ __ `/ __ `/ __ \/ __ \/ __ \/ __  /
+| |/ / /_/ / /_/ / /_/ / /_/ / /_/ / / / / /_/ /
+|___/\__,_/\__, /\__,_/_.___/\____/_/ /_/\__,_/
+          /____/
+```
 
-<!--
-**justvagabond/justvagabond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps Engineer working with Linux, containers, CI/CD and infrastructure as code.
 
-Here are some ideas to get you started:
+I build reliable infrastructure, automate workflows and document what I learn.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+Linux · Docker · Kubernetes · Terraform · GitHub Actions · Python · Bash
+
+### Focus
+
+Infrastructure · CI/CD · Containers · Automation · Monitoring
+
+---
+
+> *"The journey is the destination."*
+
+```bash
+justvagabond@linux:~$
+```
